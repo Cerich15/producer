@@ -1,0 +1,1208 @@
+origins:
+  -  http://localhost:4000
+  -  http://10.172.81.115:4000
+clientRoles:
+  owner: OW
+  benificiary: BN
+  lifeInsured: LF
+  payor: PY
+  agent: AG
+
+logging:
+  level:
+    root: ${LOG_LEVEL:INFO}
+#Start of -for Requests-
+actions:
+  - GETPLCY
+  - GETCLNTB
+  - LARTENQ
+  - FLSURINQ
+  - PRSURINQ
+  - COLFFINQ
+  - PDFPWINQ
+  - PDFFWINQ
+  - PLOANINQ
+  - CDIVINQ
+  - LRPSINQ
+  - VWCTRLN
+  - GETRSNC
+  - GETBSBCD
+  - LSTTPP
+  - FTPSINQ
+  - PRSURVAL
+  - DISBMTHD
+  - GETOPRBK
+  - PRSURPND
+  - GETPYNBR
+  - OPRCRT
+  - USRMAINT
+  - LARTSUSP
+  - CHKUNIT
+  - ENQPYMT
+  - FIPRCRT
+  - FIPRBLK
+  - FLSURVAL
+  - GETPYBLK
+  - BLKSUSP
+  - BPMSTAT
+  - CHKUNPR
+
+processes:
+  - LARTPND
+  - LARTAPR
+  - LARTDCL
+  - LAPRPPN
+  - LAPRDCL
+  - LAROVRP
+  - LAAPROV
+  - FLSURVAL
+  - PRSURVAL
+  - CSHRCPT
+  - ROVRPND
+  - ROVRAPR
+  - PRSURPND
+  - PRSURAPR
+  - RVSLBILL
+  - OPRAPR
+  - OPRSBM
+  - OPRRCV
+  - APRPYMT
+  - FLSURPND
+  - FLSURAPR
+
+requestData:
+  GETPLCY:
+    - policyNo
+  GETCLNTB:
+    - clientId
+  LARTENQ:
+    - policyNo
+  LARTPND:
+    - policyNo
+  LARTAPR:
+    - chdrNum
+  LARTDCL:
+    - chdrNum
+  LAPRPPN:
+    - chdrNum
+    - reasonCode
+    - reasonDesc
+  LAPRDCL:
+    - chdrNum
+    - reasonCode
+    - reasonDesc
+  LAROVRP:
+    - policyNo
+  LAAPROV:
+    - policyNo
+    - isApproved
+  FLSURINQ:
+    - chdrNum
+  FLSURVAL:
+    - chdrNum
+    - effectivityDate
+    - reasonCode
+    - activeValue01
+    - currency01
+    - coverage01
+    - estimatedMaturityValue01
+    - life01
+    - rider01
+    - shortDesc01
+    - fieldType01
+    - virtualFund01
+    - activeValue02
+    - currency02
+    - coverage02
+    - estimatedMaturityValue02
+    - life02
+    - rider02
+    - shortDesc02
+    - fieldType02
+    - virtualFund02
+    - activeValue03
+    - currency03
+    - coverage03
+    - estimatedMaturityValue03
+    - life03
+    - rider03
+    - shortDesc03
+    - fieldType03
+    - virtualFund03
+    - activeValue04
+    - currency04
+    - coverage04
+    - estimatedMaturityValue04
+    - life04
+    - rider04
+    - shortDesc04
+    - fieldType04
+    - virtualFund04
+    - activeValue05
+    - currency05
+    - coverage05
+    - estimatedMaturityValue05
+    - life05
+    - rider05
+    - shortDesc05
+    - fieldType05
+    - virtualFund05
+    - activeValue06
+    - currency06
+    - coverage06
+    - estimatedMaturityValue06
+    - life06
+    - rider06
+    - shortDesc06
+    - fieldType06
+    - virtualFund06
+  PRSURINQ:
+    - chdrNum
+    - effectivityDate
+  PRSURVAL:
+    - chdrNum
+    - effectivityDate
+    - reasonCode
+    - actualClaimValue01
+    - currency01
+    - coverage01
+    - riderRiskCommenceDate01
+    - estimatedMaturityValue01
+    - riderNumber01
+    - shortDesc01
+    - fieldType01
+    - virtualFund01
+    - partialSurrenderPercentageRequest01
+    - actualClaimValue02
+    - currency02
+    - coverage02
+    - riderRiskCommenceDate02
+    - estimatedMaturityValue02
+    - riderNumber02
+    - shortDesc02
+    - fieldType02
+    - virtualFund02
+    - partialSurrenderPercentageRequest02
+    - actualClaimValue03
+    - currency03
+    - coverage03
+    - riderRiskCommenceDate03
+    - estimatedMaturityValue03
+    - riderNumber03
+    - shortDesc03
+    - fieldType03
+    - virtualFund03
+    - partialSurrenderPercentageRequest03
+    - actualClaimValue04
+    - currency04
+    - coverage04
+    - riderRiskCommenceDate04
+    - estimatedMaturityValue04
+    - riderNumber04
+    - shortDesc04
+    - fieldType04
+    - virtualFund04
+    - partialSurrenderPercentageRequest04
+    - actualClaimValue05
+    - currency05
+    - coverage05
+    - riderRiskCommenceDate05
+    - estimatedMaturityValue05
+    - riderNumber05
+    - shortDesc05
+    - fieldType05
+    - virtualFund05
+    - partialSurrenderPercentageRequest05
+    - actualClaimValue06
+    - currency06
+    - coverage06
+    - riderRiskCommenceDate06
+    - estimatedMaturityValue06
+    - riderNumber06
+    - shortDesc06
+    - fieldType06
+    - virtualFund06
+    - partialSurrenderPercentageRequest06
+
+  FLSURPND:
+    - chdrNum
+    - effectivityDate
+    - reasonCode
+    - activeValue01
+    - currency01
+    - coverage01
+    - estimatedMaturityValue01
+    - life01
+    - riderNumber01
+    - shortDesc01
+    - fieldType01
+    - virtualFund01
+    - activeValue02
+    - currency02
+    - coverage02
+    - estimatedMaturityValue02
+    - life02
+    - riderNumber02
+    - shortDesc02
+    - fieldType02
+    - virtualFund02
+    - activeValue03
+    - currency03
+    - coverage03
+    - estimatedMaturityValue03
+    - life03
+    - riderNumber03
+    - shortDesc03
+    - fieldType03
+    - virtualFund03
+    - activeValue04
+    - currency04
+    - coverage04
+    - estimatedMaturityValue04
+    - life04
+    - riderNumber04
+    - shortDesc04
+    - fieldType04
+    - virtualFund04
+    - activeValue05
+    - currency05
+    - coverage05
+    - estimatedMaturityValue05
+    - life05
+    - riderNumber05
+    - shortDesc05
+    - fieldType05
+    - virtualFund05
+    - activeValue06
+    - currency06
+    - coverage06
+    - estimatedMaturityValue06
+    - life06
+    - riderNumber06
+    - shortDesc06
+    - fieldType06
+    - virtualFund06
+
+
+  PRSURPND:
+    - chdrNum
+    - effectivityDate
+    - reasonCode
+    - actualClaimValue01
+    - currency01
+    - coverage01
+    - riderRiskCommenceDate01
+    - estimatedMaturityValue01
+    - riderNumber01
+    - shortDesc01
+    - fieldType01
+    - virtualFund01
+    - partialSurrenderPercentageRequest01
+    - actualClaimValue02
+    - currency02
+    - coverage02
+    - riderRiskCommenceDate02
+    - estimatedMaturityValue02
+    - riderNumber02
+    - shortDesc02
+    - fieldType02
+    - virtualFund02
+    - partialSurrenderPercentageRequest02
+    - actualClaimValue03
+    - currency03
+    - coverage03
+    - riderRiskCommenceDate03
+    - estimatedMaturityValue03
+    - riderNumber03
+    - shortDesc03
+    - fieldType03
+    - virtualFund03
+    - partialSurrenderPercentageRequest03
+    - actualClaimValue04
+    - currency04
+    - coverage04
+    - riderRiskCommenceDate04
+    - estimatedMaturityValue04
+    - riderNumber04
+    - shortDesc04
+    - fieldType04
+    - virtualFund04
+    - partialSurrenderPercentageRequest04
+    - actualClaimValue05
+    - currency05
+    - coverage05
+    - riderRiskCommenceDate05
+    - estimatedMaturityValue05
+    - riderNumber05
+    - shortDesc05
+    - fieldType05
+    - virtualFund05
+    - partialSurrenderPercentageRequest05
+    - actualClaimValue06
+    - currency06
+    - coverage06
+    - riderRiskCommenceDate06
+    - estimatedMaturityValue06
+    - riderNumber06
+    - shortDesc06
+    - fieldType06
+    - virtualFund06
+    - partialSurrenderPercentageRequest06
+  COLFFINQ:
+    - policyNo
+  PDFPWINQ:
+    - policyNo
+  PDFFWINQ:
+    - policyNo
+  PLOANINQ:
+    - policyNo
+  CDIVINQ:
+    - policyNo
+  LRPSINQ:
+    - policyNo
+  GETRSNC:
+    - policyNo
+  GETBSBCD:
+    - policyNo
+  LSTTPP:
+    - clientId
+  ROVRAPR:
+    - policyNo
+    - decision
+  #FOR OSP - START
+  PROPOSAL:
+    - policyNo
+    - clients
+    - plans
+  #FOR OSP - END
+  VWCTRLN:
+    - bankCode
+  CSHRCPT:
+    - bankCode
+    - BSBCode
+    - chequeNumber
+    - requiredP
+    - paymentMethod
+    - chequeDate
+    - TPP
+    - TPPNum
+    - chequeClass
+    - PRNo
+    - clientNum
+    - amountPaid
+    - policyNum
+    - paymentDesc
+  ROVRPND:
+    - chdrNum
+  FTPSINQ:
+    - chdrNum
+  #  for plukbpmas558
+  DISBMTHD: #  wala talaga syang input na required pero since may padding na 8/10 nag lagay ng plcyNo para matawag
+    - policyNo
+
+  # for plukbpmas 558
+  GETOPRBK:
+    - disbursementMthd
+    - nextPage
+    - nextRecord
+
+  # for plukbpmas 616
+  PRSURAPR:
+    - policyNo
+    - decision
+    - approveAndDeclineFlag
+    - forUnitDealing
+
+  # for RVSLBILL
+  RVSLBILL:
+    - policyNo
+
+  # for GETPYNBR
+  GETPYNBR:
+    - act
+    - policyNo
+
+  # for OPRCRT
+  OPRCRT:
+    - act
+    - paymentNo
+    - paymentMode
+    - bankCodes
+    - accountNo
+    - accountName
+    - mbbCode
+    - sbbCode
+    - mobileNo
+
+  # for OPRAPR
+  OPRAPR:
+    - paymentNo
+
+  # for OPRSBM
+  OPRSBM:
+    - paymentNo
+  # PLUKBPMAS 826
+  USRMAINT:
+    - tranCode
+    - nextPage
+    - startUserRecord
+    - startTZ923Record
+  CHKUNIT:
+    - effectivityDate
+    - fundType
+  FIPRCRT:
+    - paymentNo
+    - policyNo
+    - clientId
+    - accountNo
+  FIPRBLK:
+    - paymentNo01
+    - policyNo01
+    - clientId01
+    - accountNo01
+    - paymentNo02
+    - policyNo02
+    - clientId02
+    - accountNo02
+    - paymentNo03
+    - policyNo03
+    - clientId03
+    - accountNo03
+    - paymentNo04
+    - policyNo04
+    - clientId04
+    - accountNo04
+    - paymentNo05
+    - policyNo05
+    - clientId05
+    - accountNo05
+    - paymentNo06
+    - policyNo06
+    - clientId06
+    - accountNo06
+    - paymentNo07
+    - policyNo07
+    - clientId07
+    - accountNo07
+    - paymentNo08
+    - policyNo08
+    - clientId08
+    - accountNo08
+    - paymentNo09
+    - policyNo09
+    - clientId09
+    - accountNo09
+    - paymentNo10
+    - policyNo10
+    - clientId10
+    - accountNo10
+    - paymentNo11
+    - policyNo11
+    - clientId11
+    - accountNo11
+    - paymentNo12
+    - policyNo12
+    - clientId12
+    - accountNo12
+    - paymentNo13
+    - policyNo13
+    - clientId13
+    - accountNo13
+    - paymentNo14
+    - policyNo14
+    - clientId14
+    - accountNo14
+    - paymentNo15
+    - policyNo15
+    - clientId15
+    - accountNo15
+    - paymentNo16
+    - policyNo16
+    - clientId16
+    - accountNo16
+    - paymentNo17
+    - policyNo17
+    - clientId17
+    - accountNo17
+    - paymentNo18
+    - policyNo18
+    - clientId18
+    - accountNo18
+    - paymentNo19
+    - policyNo19
+    - clientId19
+    - accountNo19
+    - paymentNo20
+    - policyNo20
+    - clientId20
+    - accountNo20
+
+  BLKSUSP:
+    - policyNo01
+    - policyNo02
+    - policyNo03
+    - policyNo04
+    - policyNo05
+    - policyNo06
+    - policyNo07
+    - policyNo08
+    - policyNo09
+    - policyNo10
+
+  CHKUNPR:
+    - policyNo01
+    - policyNo02
+    - policyNo03
+    - policyNo04
+    - policyNo05
+    - policyNo06
+    - policyNo07
+    - policyNo08
+    - policyNo09
+    - policyNo10
+
+  #PLUKBPMAS 922
+  OPRRCV:
+    - paymentNo
+
+  # for LARTSUSP
+  LARTSUSP:
+    - policyNo
+
+  #PLUKBPMAS 924
+  ENQPYMT:
+    - paymentNo
+
+  GETPYBLK:
+    - array #array of policyNo
+
+  #APRPYMT
+  APRPYMT:
+    - counter01
+    - clientNumber01
+    - policyNo01
+    - paymentNumber01
+    - counter02
+    - clientNumber02
+    - policyNo02
+    - paymentNumber02
+    - counter03
+    - clientNumber03
+    - policyNo03
+    - paymentNumber03
+    - counter04
+    - clientNumber04
+    - policyNo04
+    - paymentNumber04
+    - counter05
+    - clientNumber05
+    - policyNo05
+    - paymentNumber05
+    - counter06
+    - clientNumber06
+    - policyNo06
+    - paymentNumber06
+    - counter07
+    - clientNumber07
+    - policyNo07
+    - paymentNumber07
+    - counter08
+    - clientNumber08
+    - policyNo08
+    - paymentNumber08
+    - counter09
+    - clientNumber09
+    - policyNo09
+    - paymentNumber09
+    - counter10
+    - clientNumber10
+    - policyNo10
+    - paymentNumber10
+  FLSURAPR:
+    - policyNo
+    - approveAndDeclineFlag
+    - decision
+  BPMSTAT:
+    - chdrNum
+
+arrayOfStringParameter:
+  - plans
+  - errorInfo
+  - coverageDetails
+arrayOfObjectParamater:
+  - clients
+  - coverageDetails
+  - errorInfo
+  - authorizedDetails
+  - withdrawalRequest
+
+# for GETPYNBR
+
+
+
+requestLength:
+  policyNo: 8
+  chdrNum: 10
+  clientId: 8
+  isApproved: 1
+  effectivityDate: 8
+  reasonCode: 4
+  reasonDesc: 50
+  actualValue: 17
+  percentage: 5
+  fund: 4
+  act: 1
+  bankCode: 2
+
+  #FOR OSP - START
+  plans: 8
+  firstName: 30
+  lastName: 30
+  middleName: 30
+  clientAction: 1
+  addressType: 1
+  birthPlace: 20
+  clientAddress1: 30
+  clientAddress2: 30
+  clientAddress3: 30
+  clientAddress4: 30
+  clientAddress5: 30
+  clientDateOfBirth: 8
+  clientDateOfBirthYear: 4
+  clientDateOfBirthMonth: 2
+  clientDateOfBirthDay: 2
+  #FOR OSP - END
+  #FOR CSHRCPT
+  BSBCode: 10
+  chequeNumber: 30
+  requiredP: 18
+  paymentMethod: 1
+  chequeDate: 8
+  TPP: 1
+  TPPNum: 4
+  chequeClass: 1
+  PRNo: 10
+  clientNum: 10
+  amountPaid: 18
+  policyNum: 16
+  paymentDesc: 30
+  #FOR CSHRCPT -END
+  decision: 1
+  #FOR PRSURVAL -Start
+  #01 -start
+  actualClaimValue01: 17
+  currency01: 3
+  coverage01: 2
+  riderRiskCommenceDate01: 8
+  estimatedMaturityValue01: 17
+  riderNumber01: 2
+  shortDesc01: 10
+  fieldType01: 1
+  virtualFund01: 4
+  partialSurrenderPercentageRequest01: 5
+  #01 -end
+  #02 -start
+  actualClaimValue02: 17
+  currency02: 3
+  coverage02: 2
+  riderRiskCommenceDate02: 8
+  estimatedMaturityValue02: 17
+  riderNumber02: 2
+  shortDesc02: 10
+  fieldType02: 1
+  virtualFund02: 4
+  partialSurrenderPercentageRequest02: 5
+  #02 -end
+  #03 -start
+  actualClaimValue03: 17
+  currency03: 3
+  coverage03: 2
+  riderRiskCommenceDate03: 8
+  estimatedMaturityValue03: 17
+  riderNumber03: 2
+  shortDesc03: 10
+  fieldType03: 1
+  virtualFund03: 4
+  partialSurrenderPercentageRequest03: 5
+  #03 -end
+  #04 -start
+  actualClaimValue04: 17
+  currency04: 3
+  coverage04: 2
+  riderRiskCommenceDate04: 8
+  estimatedMaturityValue04: 17
+  riderNumber04: 2
+  shortDesc04: 10
+  fieldType04: 1
+  virtualFund04: 4
+  partialSurrenderPercentageRequest04: 5
+  #04 -end
+  #05 -start
+  actualClaimValue05: 17
+  currency05: 3
+  coverage05: 2
+  riderRiskCommenceDate05: 8
+  estimatedMaturityValue05: 17
+  riderNumber05: 2
+  shortDesc05: 10
+  fieldType05: 1
+  virtualFund05: 4
+  partialSurrenderPercentageRequest05: 5
+  #05 -end
+  #06 -start
+  actualClaimValue06: 17
+  currency06: 3
+  coverage06: 2
+  riderRiskCommenceDate06: 8
+  estimatedMaturityValue06: 17
+  riderNumber06: 2
+  shortDesc06: 10
+  fieldType06: 1
+  virtualFund06: 4
+  partialSurrenderPercentageRequest06: 5
+  #06 -end
+  #for GETOPRBK
+  disbursementMthd: 10
+  nextPage: 1
+  nextRecord: 3
+  approveAndDeclineFlag: 1
+  # for OPRCRT
+  paymentNo: 9
+  paymentMode: 8
+  bankCodes: 8
+  accountNo: 16
+  accountName: 30
+  mbbCode: 8
+  sbbCode: 8
+  mobileNo: 16
+  #PLUKBPMAS 826
+  tranCode: 4
+  startUserRecord: 3
+  startTZ923Record: 3
+  fundType: 4
+  #APRPYMT
+  counter01: 2
+  clientNumber01: 8
+  paymentNumber01: 9
+  counter02: 2
+  clientNumber02: 8
+  paymentNumber02: 9
+  counter03: 2
+  clientNumber03: 8
+  paymentNumber03: 9
+  counter04: 2
+  clientNumber04: 8
+  paymentNumber04: 9
+  counter05: 2
+  clientNumber05: 8
+  paymentNumber05: 9
+  counter06: 2
+  clientNumber06: 8
+  paymentNumber06: 9
+  counter07: 2
+  clientNumber07: 8
+  paymentNumber07: 9
+  counter08: 2
+  clientNumber08: 8
+  paymentNumber08: 9
+  counter09: 2
+  clientNumber09: 8
+  paymentNumber09: 9
+  counter10: 2
+  clientNumber10: 8
+  paymentNumber10: 9
+
+  #for FIPRBLK
+  policyNo01: 8
+  clientId01: 8
+  paymentNo01: 9
+  accountNo01: 16
+  paymentNo02: 9
+  policyNo02: 8
+  clientId02: 8
+  accountNo02: 16
+  paymentNo03: 9
+  policyNo03: 8
+  clientId03: 8
+  accountNo03: 16
+  paymentNo04: 9
+  policyNo04: 8
+  clientId04: 8
+  accountNo04: 16
+  paymentNo05: 9
+  policyNo05: 8
+  clientId05: 8
+  accountNo05: 16
+  paymentNo06: 9
+  policyNo06: 8
+  clientId06: 8
+  accountNo06: 16
+  paymentNo07: 9
+  policyNo07: 8
+  clientId07: 8
+  accountNo07: 16
+  paymentNo08: 9
+  policyNo08: 8
+  clientId08: 8
+  accountNo08: 16
+  paymentNo09: 9
+  policyNo09: 8
+  clientId09: 8
+  accountNo09: 16
+  paymentNo10: 9
+  policyNo10: 8
+  clientId10: 8
+  accountNo10: 16
+  policyNo11: 8
+  clientId11: 8
+  paymentNo11: 9
+  accountNo11: 16
+  paymentNo12: 9
+  policyNo12: 8
+  clientId12: 8
+  accountNo12: 16
+  paymentNo13: 9
+  policyNo13: 8
+  clientId13: 8
+  accountNo13: 16
+  paymentNo14: 9
+  policyNo14: 8
+  clientId14: 8
+  accountNo14: 16
+  paymentNo15: 9
+  policyNo15: 8
+  clientId15: 8
+  accountNo15: 16
+  paymentNo16: 9
+  policyNo16: 8
+  clientId16: 8
+  accountNo16: 16
+  paymentNo17: 9
+  policyNo17: 8
+  clientId17: 8
+  accountNo17: 16
+  paymentNo18: 9
+  policyNo18: 8
+  clientId18: 8
+  accountNo18: 16
+  paymentNo19: 9
+  policyNo19: 8
+  clientId19: 8
+  accountNo19: 16
+  paymentNo20: 9
+  policyNo20: 8
+  clientId20: 8
+  accountNo20: 16
+  #end of FIPRBLK
+  activeValue01: 17
+  activeValue02: 17
+  activeValue03: 17
+  activeValue04: 17
+  activeValue05: 17
+  activeValue06: 17
+  life01: 2
+  life02: 2
+  life03: 2
+  life04: 2
+  life05: 2
+  life06: 2
+  rider01: 2
+  rider02: 2
+  rider03: 2
+  rider04: 2
+  rider05: 2
+  rider06: 2
+#  currency: 3
+#  coverage: 2
+#  estimatedMaturityValue: 17
+#  life: 2
+#  rider: 2
+#  shortDescription: 10
+#  fieldType: 1
+#  virtualFund: 4
+  #GETPYBLK
+  transType: 2
+  #PRSURAPR
+  forUnitDealing: 1
+
+fixedRequestLength:
+  - policyNo
+  - clientId
+  - isApproved
+#End of -for Requests-
+
+lartenqConvertion:
+  - lapseX
+  - lapseU
+  - reinstatementFee
+  - lapseS
+  - requiredPremium
+  - totalAmount
+  - adjustmentAmount
+  - pdfBalance
+  - pdfSuspense
+
+flsurinqMoneyConvertion:
+  - claimAmount
+  - policyDebtAmount
+  - cashAmount
+  - withdrawalCharge
+  - actualClaimValue
+  - estimatedTotalClaimValue
+  - actualValueHidden
+  - estimatedValueHidden
+  - fundUnit
+  - estimatedTotal
+  - netDebt
+  - otherAdjustment
+  - policyLoan
+  - estimatedMaturityValue
+
+
+flsurinqDateConvertion:
+  - billedToDate
+  - effectiveDate
+  - occDate
+  - paidToDate
+  - lastPaymentPostDate
+  - benefitBillDate
+
+
+prsurinqMoneyConvertion:
+  - clamant
+  - estimatedTotal
+  - prcnt
+  - prwdwlChrg
+  - totalAmount
+  - totalFee
+  - zgcopIamt
+  - zwdwdlAmount
+  - zwdwlChg
+  - actualValue
+  - estimatedValue
+  - hactVal
+  - totalEstAmount
+  - hactval
+  - emv
+  - withdrawalCharge
+  - withdrawalAmount
+  - partialWithdrawCharge
+  - totalAmt
+  - zgcopiamt
+  - claimAmount
+  - hemv
+  - fundUnit
+  #  new added for plukbpmas 463
+  - actualClaimValue
+  - estimatedMaturityValue
+  - actualValueHidden
+  - estimatedValueHidden
+  - estimatedTotalClaimValue
+  - totalFeeForPlan
+  - amountIncurred
+  - premiumWithdrawalCharge
+
+#new added for plukbpmas 535
+ftpsinqDateConvertion:
+  - pirBeneDateOfBirth
+  - assigneeStartDate
+
+
+prsurinqDateConvertion:
+  - billedToDate
+  - occDate
+  - paidToDate
+  - lastPaymentPostDate
+  - benefitBillDate
+  - contractRCD
+  - effectiveDate
+  - riderRiskCommenceDate
+
+
+
+prsurvalMoneyConvertion:
+  - clamant
+  - estimatedTotal
+  - prcnt
+  - prwdwlChrg
+  - totalAmount
+  - totalFee
+  - zgcopIamt
+  - zwdwdlAmount
+  - zwdwlChg
+  - actualValue
+  - estimatedValue
+  - hactVal
+
+
+
+
+prsurvalDateConvertion:
+  - billedToDate
+  - effectivityDate
+  - occDate
+  - paidToDate
+  - lastPaymentPostDate
+  - benefitBillDate
+  - pirBeneDateOfBirth
+
+
+fiprblkMoneyConvertion:
+  - paymentAmt
+  - lppsAmt
+
+blksuspMoneyConvertion:
+  - currentPremium
+  - lpxAmount
+  - lpuAmount
+  - lpsAmount
+  
+aprpymtMoneyConvertion:
+  - paymentAmount
+
+dateConvertion:
+  - billedToDate
+  - rcDate
+  - effectivityDate
+  - paidToDate
+  - zrecvDate
+  - currentValueDate
+  - occDate
+  - hcapdnt
+  - lastPaymentPostDate
+  - benefitBillDate
+  - riderRiskCommenceDate
+  - assigneeEndDate
+  - assigneeStartDate
+
+  #  PLUKBPMAS 946
+  - authorisationDate
+  - presentedDate
+  - transactionDate
+  - dateSubmitted
+  - dateReceive
+
+pyblkMoneyConvertion:
+  - disbursementAmount
+
+moneyConvertion:
+  - intAmt
+  - zanndep
+  - zcurprmbal
+  - zwdwlamt01
+  - zwdwlamt04
+  - feemin01
+  - feemin02
+  - pymnt01
+  - pymnt02
+  - zcurprmBal
+  - zwdwlAmt01
+  - zwdwlAmt02
+  - zwdwlAmt03
+  - zwdwlAmt04
+  - zwdwlAmt05
+  - zwdwlAmt06
+  - loanAllow
+  - loanSum
+  - loanValue
+  - ntlce
+  - surrVal
+  - tplstmdty
+  - zrcshamt
+  - clamant
+  - estimatedTotal
+  - otherAdjustment
+  - policyLoan
+  - tbdamt
+  - actualValue
+  - emv
+  - zwdv
+  - totalAmount
+  - phpAmt1
+  - phpAmt2
+  - fundUnit
+  - totalPaymentSuspense
+  - approvalLimitPHP
+  - approvalLimitUSD
+  - paymentAmt
+  - lppsAmt
+  - withdrawalCharge
+  - surrenderCharge
+  - estimatedTotalClaimValue
+  - claimAmount
+  - withdrawalAmount
+
+  #PLUKBPMAS 946
+  - docAmountInAccountingCurrency
+  - docAmountInOrigCurrency
+  - amountInAccountingCurrency
+  - amountInOrigCurrency
+
+  #PCAONEPULSE 28105
+  - disbursementAmount
+
+
+
+unformattedMoneyList:
+  - actualValue
+  - percentage
+  - partialSurrenderPercentageRequest
+
+errorMessage:
+  GETPLCY: ERRMSG
+  BPMSTAT: ERRMSG
+  GETCLNTB: ERRMSG
+  LARTENQ: ERRMSG
+  FLSURINQ: ERRMSG
+  PRSURINQ: ERRMSG
+  COLFFINQ: ERRMSG
+  PDFPWINQ: ERRMSG
+  PDFFWINQ: ERRMSG
+  PLOANINQ: ERRMSG
+  CDIVINQ: ERRMSG
+  LARTPND: ERRMSG
+  LARTAPR: ERRMSG
+  LARTDCL: ERRMSG
+  LAPRPPN: ERRMSG
+  LAPRDCL: ERRMSG
+  LAROVRP: ERRMSG
+  LAAPROV: ERRMSG
+  BOPSUW: ERRMSG
+  FLSURVAL: ERRFSVAL
+  PRSURVAL: ERRPRVAL
+  VWCTRLN: ERRMSG2
+  CSHRCPT: ERRMSG3
+  GETRSNC: ERRMSG
+  GETBSBCD: ERRMSG2
+  LSTTPP: ERRMSG
+  ROVRPND: ERRMSG
+  FTPSINQ: ERRMSG
+  DISBMTHD: ERRMSG
+  GETOPRBK: ERRMSG
+  PRSURPND: ERRPRVAL
+  PRSURAPR: ERRMSG
+  FLSURAPR: ERRMSG
+  RVSLBILL: ERRMSG
+  GETPYNBR: ERRMSG5
+  OPRCRT: ERRMSG6
+  OPRAPR: ERRMSG4
+  OPRSBM: ERRMSG4
+  FIPRCRT: ERRMSG
+  LARTSUSP: ERRMSG5
+  OPRRCV: ERRMSG
+  CHKUNIT: ERRMSG5
+  ENQPYMT: ERRMSG
+  FIPRBLK: ERRMSG
+  FLSURPND: ERRMSG
+  GETPYBLK: ERRMSG
+  BLKSUSP: ERRMSG
+  CHKUNPR: ERRMSG
+
+  management:
+    endpoints:
+      web:
+        exposure:
+          include: health
+    endpoint:
+      health:
+        show-details: always

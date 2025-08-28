@@ -1,0 +1,20 @@
+name: CICD Pipeline
+
+on:
+  push:
+    branches:
+      - master
+      - release/*
+      - develop
+      - feature/*
+      - bugfix/*
+
+  workflow_dispatch:
+
+jobs:
+  build-test-deploy:
+    uses: pru-pss/pss-eta-reusable_workflows/.github/workflows/pluk-ci-docker-build.yml@main
+    with:
+      environment: "${{ github.event_name == 'workflow_dispatch' && 'uat' || contains(github.ref_name, 'master') && 'prd' || contains(github.ref_name, 'main') && 'prd' || contains(github.ref_name, 'release') && 'sit' || contains(github.ref_name, 'feature') && 'sit' || contains(github.ref_name, 'bugfix') && 'sit' || contains(github.ref_name, 'develop') && 'dev'}}"
+      event_name: ${{ github.event_name }}
+    secrets: inherit
